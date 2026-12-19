@@ -4,7 +4,7 @@
 
 **I build Arabic-first apps that work fully offline — Flutter for web and Android.**
 
-I'm a building electrician from Egypt. I build the tools I need for my own work and ship them as real apps: an electrical encyclopedia, a book reader, an Islamic app, an expense tracker.
+I build the tools I need for my own work and ship them as real apps: an electrical encyclopedia, a book reader, an Islamic app, an expense tracker.
 
 Every app here works offline, without an account and without a server — all data stays on the user's device.
 
@@ -121,7 +121,7 @@ Arabic Flutter chat app for mobile and web: conversations, groups, statuses, and
 
 **أبني تطبيقات عربية تعمل بدون إنترنت — Flutter للويب والأندرويد.**
 
-كهربائي مباني من مصر، وأبني التطبيقات اللي محتاجها في شغلي بنفسي وأطلعها تطبيقات حقيقية: موسوعة كهرباء، قارئ كتب، تطبيق إسلامي، ودفتر مصاريف.
+أبني التطبيقات اللي محتاجها في شغلي بنفسي وأطلعها تطبيقات حقيقية: موسوعة كهرباء، قارئ كتب، تطبيق إسلامي، ودفتر مصاريف.
 
 كل تطبيق هنا شغال أوفلاين، من غير حساب ومن غير سيرفر، وكل البيانات على جهاز المستخدم.
 
