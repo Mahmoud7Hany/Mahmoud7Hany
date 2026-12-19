@@ -127,7 +127,7 @@ Arabic Flutter chat app for mobile and web: conversations, groups, statuses, and
 
 <table dir="rtl">
 <tr>
-<td width="50%" align="center" valign="top">
+<td width="46%" align="center" valign="top">
 <a href="https://mahmoud7hany.github.io/kahraba-al-mabani/"><img src="kahraba.png" width="230" alt="كهرباء المباني"></a>
 <br>
 <h3>كهرباء المباني</h3>
@@ -139,7 +139,7 @@ Arabic Flutter chat app for mobile and web: conversations, groups, statuses, and
 <a href="https://mahmoud7hany.github.io/kahraba-al-mabani/kahraba-al-mabani.apk">تحميل APK</a> &middot;
 <a href="https://github.com/Mahmoud7Hany/kahraba-al-mabani">الكود</a>
 </td>
-<td width="50%" align="center" valign="top">
+<td width="46%" align="center" valign="top">
 <a href="https://mahmoud7hany.github.io/qaree-kutub/"><img src="qaree.png" width="230" alt="قارئ كتب"></a>
 <br>
 <h3>قارئ كتب</h3>
@@ -152,7 +152,7 @@ Arabic Flutter chat app for mobile and web: conversations, groups, statuses, and
 </td>
 </tr>
 <tr>
-<td width="50%" align="center" valign="top">
+<td width="46%" align="center" valign="top">
 <a href="https://mahmoud29hany.blogspot.com/2022/11/app-islam.html"><img src="islam.png" width="230" alt="تطبيق الإسلام"></a>
 <br>
 <h3>تطبيق الإسلام</h3>
@@ -163,7 +163,7 @@ Arabic Flutter chat app for mobile and web: conversations, groups, statuses, and
 <a href="https://github.com/Mahmoud7Hany/app-downloads/releases/download/v1.0.10-2206/islam-1.0.10-2206.apk">تحميل APK</a> &middot;
 <a href="https://mahmoud29hany.blogspot.com/2022/11/app-islam.html">صفحة التطبيق</a>
 </td>
-<td width="50%" align="center" valign="top">
+<td width="46%" align="center" valign="top">
 <a href="https://github.com/Mahmoud7Hany/app-downloads/releases/download/v1.0.16-b36/expenses.apk"><img src="expenses.png" width="230" alt="تطبيق المصاريف"></a>
 <br>
 <h3>المصاريف</h3>
@@ -175,7 +175,7 @@ Arabic Flutter chat app for mobile and web: conversations, groups, statuses, and
 </td>
 </tr>
 <tr>
-<td width="50%" align="center" valign="top">
+<td width="46%" align="center" valign="top">
 <a href="https://mahmoud7hany.github.io/tasbih/"><img src="tasbih.png" width="230" alt="سبحة إلكترونية"></a>
 <br>
 <h3>سبحة إلكترونية</h3>
@@ -186,7 +186,7 @@ Arabic Flutter chat app for mobile and web: conversations, groups, statuses, and
 <a href="https://mahmoud7hany.github.io/tasbih/">الموقع</a> &middot;
 <a href="https://github.com/Mahmoud7Hany/tasbih">الكود</a>
 </td>
-<td width="50%" align="center" valign="top">
+<td width="46%" align="center" valign="top">
 <a href="https://mahmoud7hany.github.io/mahmoud-chat/"><img src="chat.png" width="230" alt="تطبيق شات"></a>
 <br>
 <h3>شات</h3>
